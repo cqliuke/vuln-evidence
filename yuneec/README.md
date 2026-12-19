@@ -33,7 +33,9 @@ CVE IDs: pending.
 Timeline (CST, UTC+8) - all events on 2026-12-19:
 
 - 10:57 - report sent to support@yuneec.com; that address does not exist and the message bounced (554 RCPT does not exist).
-- 13:10 - consolidated report (all six findings) sent to the addresses listed in Yuneec's support channels: eucs@yuneec.com (Europe support) and uscs@yuneec.com (US support) - accepted and delivered; contact@yuneec.com also bounced (address does not exist).
+- 14:20 - consolidated report resent to eucs@yuneec.com / uscs@yuneec.com / contact@yuneec.com; all three bounced with "554 RCPT does not exist" (verified by SMTP RCPT probing: every generic yuneec.com address is rejected by the mail server).
+- 15:05 - SMTP RCPT probing identified exactly one accepting address on the domain: ran.xu@yuneec.com (the general contact of Yuneec Europe published in Yuneec's support channels, Tel. +49 4191 7013102).
+- 15:10 - consolidated report (all six findings) delivered to ran.xu@yuneec.com.
 - No response from the vendor so far. Delivery receipts are retained.
 
 Findings 1-4 were submitted for CVE assignment on the same day; finding 5 was submitted the same day; finding 6 will be submitted as soon as a queue slot is available.
